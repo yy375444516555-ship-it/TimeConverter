@@ -38,6 +38,4 @@ class EarthGravity {
 
             return acceleration_gcrs;
         };
-}
-
-
+};

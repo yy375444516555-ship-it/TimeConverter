@@ -12,6 +12,7 @@ add_subdirectory(lib/calceph EXCLUDE_FROM_ALL)
 add_subdirectory(lib/geographiclib EXCLUDE_FROM_ALL)
 
 add_executable(${PROJECT_NAME}
+    src/GOST4401_81.cpp
     src/main.cpp
     src/classTime.cpp
     src/EOP.cpp

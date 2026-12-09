@@ -62,8 +62,8 @@ Eigen::Vector3d Ephemeris::position(celestial_body body, const Time<Scale::TT>& 
 
     int status = calceph_compute_unit(
         eph_,
-        time.getJdInt(),
-        time.getJdFrac(),
+        tdb1,
+        tdb2,
         Ephemeris::bodyID(body),
         NAIFID_EARTH,
         units,
