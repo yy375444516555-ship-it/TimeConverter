@@ -2,7 +2,7 @@
 
 #include "classTime.h"
 #include "Satellite.h"
-
+#include "AtmosphericDrag.h"
 #include <Eigen/Dense>
 
 #include <tuple>

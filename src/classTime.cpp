@@ -35,7 +35,7 @@ Time<scale> Time<scale>::fromJD(double jd) noexcept {
 
 template<Scale scale>
 Time<scale> Time<scale>::fromMJD(double mjd) noexcept {
-    return Time(mjd + 2400000.5, 0.0);
+    return Time(2400000.5, mjd);
 }
 
 template<Scale scale>
@@ -82,7 +82,7 @@ double Time<scale>::getJd() const noexcept {
 
 template<Scale scale>
 double Time<scale>::getMjd() const noexcept {
-    return jdInt_ + jdFrac_ - 2400000.5;
+     return (jdInt_ - 2400000.5) + jdFrac_;
 }
 
 template<Scale scale>
